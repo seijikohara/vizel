@@ -200,7 +200,7 @@ importers:
         version: 0.18.5
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.1.2
-        version: 7.3.2(svelte@5.57.3)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
+        version: 7.3.2(svelte@5.59.2)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
       '@tiptap/core':
         specifier: 3.35.1
         version: 3.35.1(@tiptap/pm@3.35.1)
@@ -356,7 +356,7 @@ importers:
         version: 12.4.0
       oxfmt:
         specifier: 0.77.0
-        version: 0.77.0(svelte@5.57.3)
+        version: 0.77.0(svelte@5.59.2)
       oxlint:
         specifier: 1.92.0
         version: 1.92.0(oxlint-tsgolint@7.0.2006)
@@ -374,7 +374,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       svelte:
         specifier: ^5.56.3
-        version: 5.57.3
+        version: 5.59.2
       typedoc:
         specifier: ^0.28.19
         version: 0.28.20(@typescript/typescript6@6.0.2)
@@ -401,7 +401,7 @@ importers:
         version: 2.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@5.1.2)
       vitest-browser-svelte:
         specifier: 3.1.0
-        version: 3.1.0(svelte@5.57.3)(vitest@5.1.2)
+        version: 3.1.0(svelte@5.59.2)(vitest@5.1.2)
       vitest-browser-vue:
         specifier: 3.1.0
         version: 3.1.0(@vue/compiler-dom@3.5.46)(@vue/server-renderer@3.5.46)(vitest@5.1.2)(vue@3.5.46(@typescript/typescript6@6.0.2))
@@ -459,14 +459,14 @@ importers:
         version: link:../../../packages/svelte
       svelte:
         specifier: ^5.56.3
-        version: 5.57.3
+        version: 5.59.2
     devDependencies:
       '@hpcc-js/wasm-graphviz':
         specifier: ^1.22.1
         version: 1.30.0
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.1.2
-        version: 7.3.2(svelte@5.57.3)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
+        version: 7.3.2(svelte@5.59.2)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
       katex:
         specifier: ^0.19.0
         version: 0.19.1
@@ -809,7 +809,7 @@ importers:
     dependencies:
       '@iconify/svelte':
         specifier: ^5.2.2
-        version: 5.2.4(svelte@5.57.3)
+        version: 5.2.4(svelte@5.59.2)
       '@vizel/core':
         specifier: workspace:^
         version: link:../core
@@ -818,14 +818,14 @@ importers:
         version: link:../headless
       svelte:
         specifier: ^5
-        version: 5.57.3
+        version: 5.59.2
     devDependencies:
       '@sveltejs/package':
         specifier: ^3.0.1
-        version: 3.0.3(@typescript/typescript6@6.0.2)(svelte@5.57.3)
+        version: 3.0.3(@typescript/typescript6@6.0.2)(svelte@5.59.2)
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.1.2
-        version: 7.3.2(svelte@5.57.3)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
+        version: 7.3.2(svelte@5.59.2)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
       '@tiptap/extension-bold':
         specifier: ^3.26.1
         version: 3.35.1(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))
@@ -858,7 +858,7 @@ importers:
         version: 3.35.1(@tiptap/core@3.35.1(@tiptap/pm@3.35.1))
       svelte-check:
         specifier: ^4.7.2
-        version: 4.7.8(@typescript/typescript6@6.0.2)(picomatch@4.0.7)(svelte@5.57.3)
+        version: 4.7.8(@typescript/typescript6@6.0.2)(picomatch@4.0.7)(svelte@5.59.2)
 
   packages/vue:
     dependencies:
@@ -2765,8 +2765,9 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  devalue@5.9.4:
-    resolution: {integrity: sha512-sPAT4pztbu6586/hrhOnMKS17IJrvg12mXiSPSS3W5qDeN2RGgvZ0diZCm31dBbnevfVmujNO3IM2wrS4Y2Rhg==}
+  devalue@6.0.4:
+    resolution: {integrity: sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==}
+    engines: {node: '>=18'}
 
   devlop@1.1.0:
     resolution: {integrity: sha512-RWmIqhcFf1lRYBvNmr7qTNuyCt/7/ns2jbpp1+PalgE/rDQcBT0fioSMUpJ93irlUhC5hrg4cYqe6U+0ImW0rA==}
@@ -2820,8 +2821,8 @@ packages:
   esm-env@1.2.2:
     resolution: {integrity: sha512-Epxrv+Nr/CaL4ZcFGPJIYLWFom+YeV1DqMLHJoEd9SYRxNbaFruBwfEX/kkHUJf55j2+TUbmDcmuilbP1TmXHA==}
 
-  esrap@2.4.0:
-    resolution: {integrity: sha512-CQPcneEHw/czj32uwQC52nYnax8H4SXt25FCM+LIwGZ49cMIxpOj3bP8wmzcI+Z0HIy5KkClaPhRLfCySzwHPA==}
+  esrap@2.4.2:
+    resolution: {integrity: sha512-WpVZsWnSheHBy+fGrO/0duwnbe6ODZH1QyBbjupreSCJGojaBWRncrq+HVeIJ8eHQjEwSJg9hC4yPJyNVOrpqg==}
     peerDependencies:
       '@typescript-eslint/types': ^8.2.0
     peerDependenciesMeta:
@@ -3586,8 +3587,8 @@ packages:
       svelte: ^3.55 || ^4.0.0-next.0 || ^4.0 || ^5.0.0-next.0
       typescript: ^4.9.4 || ^5.0.0 || ^6.0.0
 
-  svelte@5.57.3:
-    resolution: {integrity: sha512-5mAftM3SoDV9X0zdF386F9p2pv8iKOwi/KfBS1XnBAkVCKFzVOLHUoa8iGWAt4buoicLmyWVRpuuD5wplXOQsg==}
+  svelte@5.59.2:
+    resolution: {integrity: sha512-XsSgJYzoRJ1GfD5IOJorwRy77eIEv8I1p+3wDQGkDIEbVd8BFXCy4PTQ8diPtuazRRHq6IWidBg2m3rDrqNtcA==}
     engines: {node: '>=18'}
 
   tabbable@6.5.1:
@@ -4101,10 +4102,10 @@ snapshots:
       '@iconify/types': 2.0.0
       react: 19.3.1
 
-  '@iconify/svelte@5.2.4(svelte@5.57.3)':
+  '@iconify/svelte@5.2.4(svelte@5.59.2)':
     dependencies:
       '@iconify/types': 2.0.0
-      svelte: 5.57.3
+      svelte: 5.59.2
 
   '@iconify/types@2.0.0': {}
 
@@ -4470,26 +4471,26 @@ snapshots:
 
   '@sveltejs/load-config@0.2.3': {}
 
-  '@sveltejs/package@3.0.3(@typescript/typescript6@6.0.2)(svelte@5.57.3)':
+  '@sveltejs/package@3.0.3(@typescript/typescript6@6.0.2)(svelte@5.59.2)':
     dependencies:
       '@sveltejs/load-config': 0.2.3
       chokidar: 6.0.0
-      svelte: 5.57.3
-      svelte2tsx: 0.7.63(@typescript/typescript6@6.0.2)(svelte@5.57.3)
+      svelte: 5.59.2
+      svelte2tsx: 0.7.63(@typescript/typescript6@6.0.2)(svelte@5.59.2)
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
-  '@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.57.3)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))':
     dependencies:
       deepmerge: 4.3.1
       obug: 3.0.0
-      svelte: 5.57.3
+      svelte: 5.59.2
       vite: 8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1)
       vitefu: 1.1.3(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
 
-  '@testing-library/svelte-core@1.1.3(svelte@5.57.3)':
+  '@testing-library/svelte-core@1.1.3(svelte@5.59.2)':
     dependencies:
-      svelte: 5.57.3
+      svelte: 5.59.2
 
   '@tiptap/core@3.35.1(@tiptap/pm@3.35.1)':
     dependencies:
@@ -5585,7 +5586,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  devalue@5.9.4: {}
+  devalue@6.0.4: {}
 
   devlop@1.1.0:
     dependencies:
@@ -5626,7 +5627,7 @@ snapshots:
 
   esm-env@1.2.2: {}
 
-  esrap@2.4.0:
+  esrap@2.4.2:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -6054,7 +6055,7 @@ snapshots:
 
   orderedmap@2.1.1: {}
 
-  oxfmt@0.77.0(svelte@5.57.3):
+  oxfmt@0.77.0(svelte@5.59.2):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -6077,7 +6078,7 @@ snapshots:
       '@oxfmt/binding-win32-arm64-msvc': 0.77.0
       '@oxfmt/binding-win32-ia32-msvc': 0.77.0
       '@oxfmt/binding-win32-x64-msvc': 0.77.0
-      svelte: 5.57.3
+      svelte: 5.59.2
 
   oxlint-tsgolint@7.0.2006:
     optionalDependencies:
@@ -6410,7 +6411,7 @@ snapshots:
       has-flag: 4.0.0
       supports-color: 7.2.0
 
-  svelte-check@4.7.8(@typescript/typescript6@6.0.2)(picomatch@4.0.7)(svelte@5.57.3):
+  svelte-check@4.7.8(@typescript/typescript6@6.0.2)(picomatch@4.0.7)(svelte@5.59.2):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@sveltejs/load-config': 0.2.3
@@ -6418,19 +6419,19 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picocolors: 1.1.1
       sade: 1.8.1
-      svelte: 5.57.3
+      svelte: 5.59.2
       typescript: '@typescript/typescript6@6.0.2'
     transitivePeerDependencies:
       - picomatch
 
-  svelte2tsx@0.7.63(@typescript/typescript6@6.0.2)(svelte@5.57.3):
+  svelte2tsx@0.7.63(@typescript/typescript6@6.0.2)(svelte@5.59.2):
     dependencies:
       dedent-js: 1.0.1
       scule: 1.3.0
-      svelte: 5.57.3
+      svelte: 5.59.2
       typescript: '@typescript/typescript6@6.0.2'
 
-  svelte@5.57.3:
+  svelte@5.59.2:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -6440,9 +6441,9 @@ snapshots:
       aria-query: 5.3.1
       axobject-query: 4.1.0
       clsx: 2.1.1
-      devalue: 5.9.4
+      devalue: 6.0.4
       esm-env: 1.2.2
-      esrap: 2.4.0
+      esrap: 2.4.2
       is-reference: 3.0.3
       locate-character: 3.0.0
       magic-string: 0.30.21
@@ -6681,10 +6682,10 @@ snapshots:
       '@types/react': 19.3.3
       '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
-  vitest-browser-svelte@3.1.0(svelte@5.57.3)(vitest@5.1.2):
+  vitest-browser-svelte@3.1.0(svelte@5.59.2)(vitest@5.1.2):
     dependencies:
-      '@testing-library/svelte-core': 1.1.3(svelte@5.57.3)
-      svelte: 5.57.3
+      '@testing-library/svelte-core': 1.1.3(svelte@5.59.2)
+      svelte: 5.59.2
       vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1))
 
   vitest-browser-vue@3.1.0(@vue/compiler-dom@3.5.46)(@vue/server-renderer@3.5.46)(vitest@5.1.2)(vue@3.5.46(@typescript/typescript6@6.0.2)):
