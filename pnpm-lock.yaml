@@ -353,7 +353,7 @@ importers:
         version: 2.2.4
       mermaid:
         specifier: ^12.2.0
-        version: 12.4.0
+        version: 12.4.1
       oxfmt:
         specifier: 0.77.0
         version: 0.77.0(svelte@5.59.2)
@@ -444,7 +444,7 @@ importers:
         version: 3.3.0
       mermaid:
         specifier: ^12.2.0
-        version: 12.4.0
+        version: 12.4.1
       vite:
         specifier: 8.4.0
         version: 8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1)
@@ -475,7 +475,7 @@ importers:
         version: 3.3.0
       mermaid:
         specifier: ^12.2.0
-        version: 12.4.0
+        version: 12.4.1
       vite:
         specifier: 8.4.0
         version: 8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1)
@@ -506,7 +506,7 @@ importers:
         version: 3.3.0
       mermaid:
         specifier: ^12.2.0
-        version: 12.4.0
+        version: 12.4.1
       vite:
         specifier: 8.4.0
         version: 8.4.0(@types/node@26.6.11)(sass@1.108.2)(yaml@2.9.1)
@@ -674,7 +674,7 @@ importers:
         version: 2.0.0
       mermaid:
         specifier: ^11.15.0 || ^12.0.0
-        version: 12.4.0
+        version: 12.4.1
       prosemirror-markdown:
         specifier: ^1.13.4
         version: 1.14.0
@@ -3193,8 +3193,8 @@ packages:
   mdurl@2.1.0:
     resolution: {integrity: sha512-1+HBaOx0zi/dQWht8rNv9MYf9qqpqL/kxI0hXImU6Y547zM6Sni8BQibt7ifgMcYtQg41ao3Ivd6cnSM86inpg==}
 
-  mermaid@12.4.0:
-    resolution: {integrity: sha512-j2gvsGUFeS/53WdYLl9H5G2YtMZX9G/PlCvV3E5Pf4j5XSnK19DwazU6wki7OTcKeYKed7+qujRDLhy8NV2zBg==}
+  mermaid@12.4.1:
+    resolution: {integrity: sha512-8uCLCSeow+N6CrNzAB54lbNFipC1DOPXZeOTeSlfvJaNUohg0A9eebmJNxs4Ik/OyEDqmF2thvyCzkwkmNnTtg==}
     engines: {node: '>=22.12.0'}
 
   micromark-util-character@2.1.1:
@@ -5951,7 +5951,7 @@ snapshots:
 
   mdurl@2.1.0: {}
 
-  mermaid@12.4.0:
+  mermaid@12.4.1:
     dependencies:
       '@braintree/sanitize-url': 7.1.2
       '@iconify/utils': 3.1.7
