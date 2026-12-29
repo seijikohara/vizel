@@ -665,7 +665,7 @@ importers:
         version: 4.0.0
       markdown-it-footnote:
         specifier: ^4.0.0
-        version: 4.0.0
+        version: 4.1.0
       markdown-it-sub:
         specifier: ^2.0.0
         version: 2.0.0
@@ -3149,8 +3149,8 @@ packages:
   markdown-it-deflist@4.0.0:
     resolution: {integrity: sha512-06186ZWDwNLg638THD70MxBeFrDMF0+nL7IWU/qwCGHGOcUIm4MTYXbfjpv0ooWnVjkSnAjW8msKaOQmNRfY6Q==}
 
-  markdown-it-footnote@4.0.0:
-    resolution: {integrity: sha512-WYJ7urf+khJYl3DqofQpYfEYkZKbmXmwxQV8c8mO/hGIhgZ1wOe7R4HLFNwqx7TjILbnC98fuyeSsin19JdFcQ==}
+  markdown-it-footnote@4.1.0:
+    resolution: {integrity: sha512-k8Te+gc5NZgjTJvJQ9P26gGNaGD3YBmFdfJPdvvgLW5S4yoBAOH2FkLUzXkZQRLYi+5A+NnR2fCrv0w4Ozl4kQ==}
 
   markdown-it-sub@2.0.0:
     resolution: {integrity: sha512-iCBKgwCkfQBRg2vApy9vx1C1Tu6D8XYo8NvevI3OlwzBRmiMtsJ2sXupBgEA7PPxiDwNni3qIUkhZ6j5wofDUA==}
@@ -5891,7 +5891,7 @@ snapshots:
 
   markdown-it-deflist@4.0.0: {}
 
-  markdown-it-footnote@4.0.0: {}
+  markdown-it-footnote@4.1.0: {}
 
   markdown-it-sub@2.0.0: {}
 
